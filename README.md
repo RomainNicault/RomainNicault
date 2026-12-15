@@ -62,6 +62,10 @@ I learned to code at **Le Wagon** (2023). I now build my own tools with AI agent
     <td width="180" valign="top"><a href="https://github.com/NousResearch/hermes-agent"><b>Hermes Agent</b></a></td>
     <td valign="top">My self-hosted AI agent: briefings, market watch and knowledge base, running around the clock</td>
   </tr>
+  <tr>
+    <td width="180" valign="top"><a href="https://github.com/RomainNicault/hermes-source-first"><b>Source First</b></a></td>
+    <td valign="top">Hermes Agent plugin, listed in its official catalog: it makes the agent draw on expert sources first (vendors, standards, recognized experts), domain by domain, before its own memory</td>
+  </tr>
 </table>
 
 ### ▲ How I think
